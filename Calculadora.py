@@ -22,3 +22,7 @@ if __name__ == "__main__":
     print(multiplicar(8,3)) #24
     print(dividir(20,4)) #5
     
+def potencia (a:float, b:float)-> float:
+    #Potencia de a elevado a la b
+    return a ** b
+print(potencia(6,4)) #1296
